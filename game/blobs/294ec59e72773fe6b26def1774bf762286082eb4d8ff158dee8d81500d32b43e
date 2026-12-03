@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime-CncSBvoW.js";var t=e({generated:()=>n}),n={feedbackToken:null,crashDsn:`https://ed0e70776ae65f6dd17e752f17fdbfaa@o4512254760124416.ingest.us.sentry.io/4512254773166080`,onlineUrl:`https://api.gotchigalaxy.app`,rcIosKey:null,rcAndroidKey:null,rcTestKey:null};export{t};
