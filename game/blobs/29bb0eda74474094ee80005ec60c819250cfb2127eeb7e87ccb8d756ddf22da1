@@ -15,7 +15,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <!-- the Mac app's window is see-through, so the splash card is rounded there, not a hard rectangle (style.css); set before anything paints -->
   <script>if (/Electron\//.test(navigator.userAgent)) document.documentElement.classList.add('desktop');</script>
-  <script type="module" crossorigin src="./assets/main-DEtyFnq7.js"></script>
+  <script type="module" crossorigin src="./assets/main-BqlJE7Ap.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-CncSBvoW.js">
   <link rel="modulepreload" crossorigin href="./assets/cjkGlyphs-D8ZISObq.js">
   <link rel="modulepreload" crossorigin href="./assets/farmSprites-Y1yT812_.js">
@@ -23,13 +23,13 @@
   <link rel="modulepreload" crossorigin href="./assets/faces-BMmkWhhd.js">
   <link rel="modulepreload" crossorigin href="./assets/legs-CkE4rXkK.js">
   <link rel="modulepreload" crossorigin href="./assets/edits-CNRJtgH2.js">
-  <link rel="modulepreload" crossorigin href="./assets/body2-CMz-D22g.js">
+  <link rel="modulepreload" crossorigin href="./assets/body2-B1Y8FYNr.js">
   <link rel="modulepreload" crossorigin href="./assets/buildConfig-DY4UTTbI.js">
   <link rel="modulepreload" crossorigin href="./assets/purchaseKeys-B_UBTCJf.js">
   <link rel="modulepreload" crossorigin href="./assets/dist-CtcOpvoJ.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-DYLc_LWX.js">
-  <link rel="modulepreload" crossorigin href="./assets/platform-DSmPSedn.js">
-  <link rel="modulepreload" crossorigin href="./assets/pieceLayers-CYrEnqKt.js">
+  <link rel="modulepreload" crossorigin href="./assets/platform-CVKJHULO.js">
+  <link rel="modulepreload" crossorigin href="./assets/pieceLayers-CKpXnWby.js">
   <link rel="modulepreload" crossorigin href="./assets/tinybedParts-DstsRKPt.js">
   <link rel="modulepreload" crossorigin href="./assets/sproutbedParts-BUOoXUJB.js">
   <link rel="modulepreload" crossorigin href="./assets/quiltbedParts-DxG92fPC.js">
@@ -46,7 +46,7 @@
   <link rel="modulepreload" crossorigin href="./assets/planetPictures-CWSG0GoY.js">
   <link rel="modulepreload" crossorigin href="./assets/definitions-YX8DcJkE.js">
   <link rel="modulepreload" crossorigin href="./assets/esm-BVK8sMlT.js">
-  <link rel="modulepreload" crossorigin href="./assets/cook-ZV661o52.js">
+  <link rel="modulepreload" crossorigin href="./assets/cook-DP4LsRRp.js">
   <link rel="modulepreload" crossorigin href="./assets/farmDress-CBl3facJ.js">
   <link rel="modulepreload" crossorigin href="./assets/mountainClouds-D7FLrQk5.js">
   <link rel="modulepreload" crossorigin href="./assets/farmDressLights-B6PgXmDo.js">
