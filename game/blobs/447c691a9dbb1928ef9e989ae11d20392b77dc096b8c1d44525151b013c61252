@@ -15,16 +15,21 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <!-- the Mac app's window is see-through, so the splash card is rounded there, not a hard rectangle (style.css); set before anything paints -->
   <script>if (/Electron\//.test(navigator.userAgent)) document.documentElement.classList.add('desktop');</script>
-  <script type="module" crossorigin src="./assets/main-CjZFev3n.js"></script>
+  <script type="module" crossorigin src="./assets/main-D5JBSwiJ.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-CncSBvoW.js">
-  <link rel="modulepreload" crossorigin href="./assets/cjkGlyphs-DCtfNADu.js">
+  <link rel="modulepreload" crossorigin href="./assets/cjkGlyphs-CZ0r6sfY.js">
   <link rel="modulepreload" crossorigin href="./assets/farmSprites-Y1yT812_.js">
-  <link rel="modulepreload" crossorigin href="./assets/farmPictures-w6TwkkXe.js">
+  <link rel="modulepreload" crossorigin href="./assets/farmPictures-BSwMZEZm.js">
   <link rel="modulepreload" crossorigin href="./assets/faces-BMmkWhhd.js">
   <link rel="modulepreload" crossorigin href="./assets/legs-CkE4rXkK.js">
   <link rel="modulepreload" crossorigin href="./assets/edits-CNRJtgH2.js">
-  <link rel="modulepreload" crossorigin href="./assets/body2-Dft0F044.js">
-  <link rel="modulepreload" crossorigin href="./assets/pieceLayers-DUcH9cXe.js">
+  <link rel="modulepreload" crossorigin href="./assets/body2-CTT_1-07.js">
+  <link rel="modulepreload" crossorigin href="./assets/buildConfig-DY4UTTbI.js">
+  <link rel="modulepreload" crossorigin href="./assets/purchaseKeys-B_UBTCJf.js">
+  <link rel="modulepreload" crossorigin href="./assets/dist-CtcOpvoJ.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-DYLc_LWX.js">
+  <link rel="modulepreload" crossorigin href="./assets/platform-C-NLrjPJ.js">
+  <link rel="modulepreload" crossorigin href="./assets/pieceLayers-CqfC5ekV.js">
   <link rel="modulepreload" crossorigin href="./assets/tinybedParts-DstsRKPt.js">
   <link rel="modulepreload" crossorigin href="./assets/sproutbedParts-BUOoXUJB.js">
   <link rel="modulepreload" crossorigin href="./assets/quiltbedParts-DxG92fPC.js">
@@ -34,24 +39,20 @@
   <link rel="modulepreload" crossorigin href="./assets/shipbedParts-CtnjZqSW.js">
   <link rel="modulepreload" crossorigin href="./assets/amethystbedParts-CMMq5aa0.js">
   <link rel="modulepreload" crossorigin href="./assets/cloudcribParts-eh1dkdsr.js">
-  <link rel="modulepreload" crossorigin href="./assets/clips-xLykdZRE.js">
-  <link rel="modulepreload" crossorigin href="./assets/routineMenus-Cgg2fLrl.js">
-  <link rel="modulepreload" crossorigin href="./assets/buildConfig-DY4UTTbI.js">
-  <link rel="modulepreload" crossorigin href="./assets/purchaseKeys-B_UBTCJf.js">
-  <link rel="modulepreload" crossorigin href="./assets/dist-CtcOpvoJ.js">
-  <link rel="modulepreload" crossorigin href="./assets/preload-helper-DYLc_LWX.js">
-  <link rel="modulepreload" crossorigin href="./assets/platform-CfLYgIl2.js">
+  <link rel="modulepreload" crossorigin href="./assets/goatbedParts-Daq8g8df.js">
+  <link rel="modulepreload" crossorigin href="./assets/berthbedParts-BXeEEynH.js">
   <link rel="modulepreload" crossorigin href="./assets/horseSeesawSeats-CrwdWvZQ.js">
   <link rel="modulepreload" crossorigin href="./assets/sandboxSpots-B5RTLxsJ.js">
   <link rel="modulepreload" crossorigin href="./assets/swingRide-Dh0VE8Ji.js">
-  <link rel="modulepreload" crossorigin href="./assets/capsulePictures-Dgr7l1nn.js">
+  <link rel="modulepreload" crossorigin href="./assets/clips-BgfsdHZm.js">
   <link rel="modulepreload" crossorigin href="./assets/moveBeats-U79os0b1.js">
+  <link rel="modulepreload" crossorigin href="./assets/capsulePictures-CdnnAWuq.js">
   <link rel="modulepreload" crossorigin href="./assets/planetPictures-CWSG0GoY.js">
   <link rel="modulepreload" crossorigin href="./assets/cardBackPictures-czcZEm2T.js">
   <link rel="modulepreload" crossorigin href="./assets/playerCardArt-4miCSs20.js">
-  <link rel="modulepreload" crossorigin href="./assets/friendMenus-DvDN8yrM.js">
+  <link rel="modulepreload" crossorigin href="./assets/cook-DkEU6-kl.js">
   <link rel="modulepreload" crossorigin href="./assets/farmDress-CBl3facJ.js">
-  <link rel="modulepreload" crossorigin href="./assets/decorate-BvtGOQ7Y.js">
+  <link rel="modulepreload" crossorigin href="./assets/decorate-Ci9EY_-Q.js">
   <link rel="modulepreload" crossorigin href="./assets/mountainClouds-D7FLrQk5.js">
   <link rel="modulepreload" crossorigin href="./assets/farmDressLights-B6PgXmDo.js">
   <link rel="modulepreload" crossorigin href="./assets/definitions-YX8DcJkE.js">
