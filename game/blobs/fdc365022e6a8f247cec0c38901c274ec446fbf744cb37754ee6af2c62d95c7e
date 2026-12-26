@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Gotchi Walk</title>
+  <style>html,body{background:0 0;margin:0;overflow:hidden}canvas{width:100vw;height:100vh;display:block}</style>
+  <script type="module" crossorigin src="./assets/walk-CcZ094Jb.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-CncSBvoW.js">
+  <link rel="modulepreload" crossorigin href="./assets/faces-BMmkWhhd.js">
+  <link rel="modulepreload" crossorigin href="./assets/cjkGlyphs-DJKg0PPe.js">
+  <link rel="modulepreload" crossorigin href="./assets/farmSprites-CR4KJgdw.js">
+  <link rel="modulepreload" crossorigin href="./assets/farmPictures-BAOG0e7q.js">
+  <link rel="modulepreload" crossorigin href="./assets/legs-CkE4rXkK.js">
+  <link rel="modulepreload" crossorigin href="./assets/edits-CNRJtgH2.js">
+  <link rel="modulepreload" crossorigin href="./assets/paper-BYrauh02.js">
+</head>
+<body><canvas id="c"></canvas></body>
+</html>
